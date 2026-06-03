@@ -1,0 +1,6 @@
+{
+  "$schema":"http://json-schema.org/draft-07/schema#",
+  "title":"GovernanceEvent",
+  "type":"object",
+  "required":["ts","event","status"]
+}

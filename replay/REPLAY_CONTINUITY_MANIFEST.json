@@ -1,0 +1,6 @@
+{
+  "runtime":"PCGC",
+  "replay_capable": true,
+  "deterministic_execution": true,
+  "continuity_status": "VALID"
+}

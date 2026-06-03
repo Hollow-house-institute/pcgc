@@ -1,0 +1,10 @@
+{
+  "title": "PCGC - Proof Carrying Governance Compiler",
+  "description": "Deterministic event-sourced governance compiler with proof validation, replay continuity, governance telemetry, and execution-time governance enforcement.",
+  "creators": [
+    {
+      "name": "Bui, Amy Pierce",
+      "orcid": "0009-0009-4806-1949"
+    }
+  ]
+}
